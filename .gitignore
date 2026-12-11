@@ -23,3 +23,5 @@ __pycache__/
 /lab4/runtime
 /lab4/lib1.so
 /lab4/lib2.so
+/capstone/server
+/capstone/client
